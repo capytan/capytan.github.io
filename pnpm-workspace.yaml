@@ -1,0 +1,5 @@
+# 7 days = 60 * 24 * 7 = 10080 minutes
+minimumReleaseAge: 10080
+allowBuilds:
+  sharp: true
+  unrs-resolver: true
